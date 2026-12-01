@@ -5,7 +5,7 @@ source 'https://rubygems.org'
 gemspec
 
 gem 'activerecord',             '7.2.4'
-gem 'bundler',                  '>= 4.1.1'
+gem 'bundler',                  '>= 4.0.24'
 gem 'factory_bot',              '6.6.0'
 gem 'nokogiri',                 '1.19.7'
 gem 'pry',                      '0.14.2'
