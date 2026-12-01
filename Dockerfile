@@ -1,6 +1,6 @@
-FROM darthjee/scripts:0.6.0 as scripts
+FROM darthjee/scripts:0.15.0 as scripts
 
-FROM darthjee/rails_gems:2.1.0 as base
+FROM darthjee/rails_gems:3.0.0 as base
 
 COPY --chown=app:app ./ /home/app/app/
 
@@ -19,4 +19,3 @@ FROM base
 
 COPY --chown=app:app --from=builder /home/app/bundle/ /usr/local/bundle/
 RUN bundle install
-RUN bundle clean --force
