@@ -11,13 +11,13 @@ Magicka
 Magica helps creating html templates for forms and display data using js applications
 such as AngulaJS
 
-**Current Release**: [1.2.0](https://github.com/darthjee/magicka/tree/1.2.0)
+**Current Release**: [1.3.0](https://github.com/darthjee/magicka/tree/1.3.0)
 
-**Next release**: [1.3.0](https://github.com/darthjee/magicka/compare/1.2.0...main)
+**Next release**: [1.4.0](https://github.com/darthjee/magicka/compare/1.3.0...main)
 
 Yard Documentation
 -------------------
-[https://www.rubydoc.info/gems/magicka/1.2.0](https://www.rubydoc.info/gems/magicka/1.2.0)
+[https://www.rubydoc.info/gems/magicka/1.3.0](https://www.rubydoc.info/gems/magicka/1.3.0)
 
 Installation
 ---------------
