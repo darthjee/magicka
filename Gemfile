@@ -6,10 +6,11 @@ gemspec
 
 gem 'activerecord',             '7.2.4'
 gem 'bundler',                  '>= 4.0.24'
-gem 'factory_bot',              '6.6.0'
+gem 'factory_bot',              '6.7.0'
 gem 'nokogiri',                 '1.19.7'
 gem 'pry',                      '0.14.2'
 gem 'pry-nav',                  '1.0.0'
+gem 'rack',                     '3.2.9'
 gem 'rails',                    '7.2.4'
 gem 'rails-controller-testing', '1.0.5'
 gem 'rake',                     '13.4.2'
